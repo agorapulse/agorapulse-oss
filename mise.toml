@@ -1,0 +1,8 @@
+# Tool versions for this repository (https://mise.jdx.dev). Run `mise install` after cloning.
+# The baseline pins nothing on purpose: only add tools this repo actually needs.
+# Renovate (mise manager, shared preset renovate/mise) bumps pinned versions.
+# Personal overrides belong in mise.local.toml (git-ignored).
+[tools]
+# terraform = "1.16.1"
+# node = "22.22.3"
+# actionlint = "1.7.12"

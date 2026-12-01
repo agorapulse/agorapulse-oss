@@ -21,3 +21,5 @@ out
 # Redis
 *.rdb
 
+mise.local.toml
+.agorapulse/flow-*

@@ -1,0 +1,3 @@
+# gitleaks allowlist: findings that are false positives or secrets already rotated and removed.
+# One fingerprint per line, exactly as printed by `gitleaks detect`: <commit-sha>:<path>:<rule-id>:<line>
+# Rotate the secret first, then add the fingerprint with a one-line reason above it.

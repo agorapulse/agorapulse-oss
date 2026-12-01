@@ -1,0 +1,12 @@
+name: "Renovate"
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+jobs:
+  renovate:
+    uses: agorapulse/platform-github-actions/.github/workflows/tpl_renovate.yml@91a1d0773feb3e429332d41099a5c7df537384ce # v13.10.0
+    secrets:
+      AGORAPULSE_RENOVATE_PRIVATE_KEY: ${{ secrets.AGORAPULSE_RENOVATE_PRIVATE_KEY }}
+      AGORAPULSE_RENOVATE_CLIENT_ID: ${{ secrets.AGORAPULSE_RENOVATE_CLIENT_ID }}

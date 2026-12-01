@@ -1,0 +1,20 @@
+name: gitleaks
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gitleaks:
+    # Keep the job id and name "gitleaks": the merge gatekeeper requires this status check.
+    name: gitleaks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}

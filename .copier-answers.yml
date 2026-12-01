@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v0.8.0
+_src_path: gh:agorapulse/repo-standards
+codeowners: '@agorapulse/platform-backend'
+default_branch: master
+jfrog_registries: ''
+renovate_terraform: false
+repo_name: agorapulse-oss
+runner_label: ubuntu-latest
+shortcut_workflow: legacy-platform

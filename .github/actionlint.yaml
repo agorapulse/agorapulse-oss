@@ -1,0 +1,25 @@
+---
+# actionlint configuration: https://github.com/rhysd/actionlint/blob/main/docs/config.md
+# Every Agorapulse self-hosted runner pool (ARC scale sets). Source of truth:
+# infra-devops/20-github-runner/runner-infra/locals.tf, locals_mention_scale_sets.tf and helmfile.yaml.
+# Managed by agorapulse/repo-standards: when a pool is added or removed, update the template and run `pulse repo update`.
+self-hosted-runner:
+  labels:
+    - ubuntu-latest
+    - arc-runner-ops-dev-arm64
+    - arc-runner-ops-beta-amd64
+    - arc-runner-ops-beta-arm64
+    - arc-runner-ops-prod-amd64
+    - arc-runner-ops-prod-arm64
+    - arc-runner-build-backend-beta-arm64
+    - arc-runner-build-backend-beta-arm64-14x30
+    - arc-runner-build-backend-prod-arm64
+    - arc-runner-build-frontend-beta-amd64
+    - arc-runner-build-frontend-beta-arm64
+    - arc-runner-build-frontend-beta-arm64-6x20
+    - arc-runner-build-frontend-prod-amd64
+    - arc-runner-build-frontend-prod-arm64
+    - arc-runner-e2e-amd64
+    - arc-runner-mention-beta
+    - arc-runner-mention-beta-amd64
+    - arc-runner-mention-prod
